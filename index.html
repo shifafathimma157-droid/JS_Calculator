@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./style.css">
+    <title>Document</title>
+</head>
+<body>
+    <div class="conatainer">
+        <form action="">
+            <p>CASIO</p>
+
+            <input type="text" id="screen" readonly>
+            <br>
+            <input type="button" class="btn number" value="7" onclick="btnClicked(value)">
+            <input type="button" class="btn number" value="8"  onclick="btnClicked(value)">
+            <input type="button" class="btn number" value="9"  onclick="btnClicked(value)">
+            <input type="button" class="btn operator" value="/"  onclick="btnClicked(value)">
+
+            <input type="button" class="btn number" value="4"  onclick="btnClicked(value)">
+            <input type="button" class="btn number" value="5"  onclick="btnClicked(value)">
+            <input type="button" class="btn number" value="6"  onclick="btnClicked(value)">
+            <input type="button" class="btn operator" value="*"  onclick="btnClicked(value)">
+
+            <input type="button" class="btn number" value="1"  onclick="btnClicked(value)">
+            <input type="button" class="btn number" value="2"  onclick="btnClicked(value)">
+            <input type="button" class="btn number" value="3"  onclick="btnClicked(value)">
+            <input type="button" class="btn operator" value="+"  onclick="btnClicked(value)">
+
+            <input type="button" class="btn clear" value="AC" onclick="clearScreen()">
+            <input type="button" class="btn number" value="0"  onclick="btnClicked(value)">
+            <input type="button" class="btn result" value="=" onclick="findResult()">
+            <input type="button" class="btn operator" value="-"  onclick="btnClicked(value)">
+
+
+        </form>
+    </div>
+
+
+
+
+    <script src="./scripts.js"></script>
+</body>
+</html>
